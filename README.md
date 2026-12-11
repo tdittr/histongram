@@ -1,3 +1,6 @@
+**Note:** I no longer have the resources to maintain this project so I am archiving it.
+
+
 [![Crates.io](https://img.shields.io/crates/v/histongram)](https://crates.io/crates/histongram)
 [![docs.rs](https://img.shields.io/docsrs/histongram)](https://docs.rs/histongram/0.2.0/histongram/)
 [![PyPI](https://img.shields.io/pypi/v/histongram)](https://pypi.org/project/histongram/)
